@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .sidebar {
+      background-color: #0f1117;
+      color: white;
+      min-height: 100vh;
+      width: 250px;
+      padding: 30px 15px;
+    }
+    .sidebar img {
+      border-radius: 50%;
+      width: 80px;
+      height: 120px;
+      object-fit:cover;
+      margin-bottom: 15px;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin: 10px 0;
+    }
+    .sidebar a.active:hover{
+      color: #00b894;
+      font-weight: bold;
+    }
+    .sidebar .social a {
+      margin-right: 10px;
+      font-size: 18px;
+    }
+    body, html {
+  height: 100%;
+  margin: 0;
+  background-color: #212529; /* or your desired background */
+}
+
+.container {
+  width: 100%;
+}
+.project-card {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.project-details {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  font-size: 13px;
+  overflow-y: auto;
+}
+.project-card:hover .project-details {
+  opacity: 1;
+}
+  </style>
+</head>
+<body>
+  <div class="d-flex">
+    <div class="sidebar d-flex flex-column align-items-center">
+      <img src="my photo-1.jpeg" alt="Profile">
+      <h5>Lavanya Jothibasu</h5>
+      <nav class="text-center">
+        <a class="active" href="Home.html">Home</a>
+        <a class="active" href="About me.html">About Me</a>
+        <a class="active" href="Resume.html">Resume</a>
+        <a class="active" href="Projects.html">Projects</a>
+        <a class="active" href="Contact.html">Contact</a>
+      </nav>
+      <div class="social mt-auto">
+        <a href="https://www.linkedin.com/in/lavanya-jothibasu"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:lavanyajothibasu@gmail.com"><i class="bi bi-envelope"></i></a>
+        <a href="https://github.com/LavanyaJothibasu"><i class="bi bi-github"></i></a>
+      </div>
+    </div>
+<section id="portfolio" class="bg-dark text-light p-5">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color: #fff;">My Work</h2>
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="project-card">
+  <img src="project-1.jpg" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>Travel Agency</p>
+    <h3>Project Info:</h3>
+    <p>ExploreWorld is a travel and tourism website showcasing popular destinations, tour packages, and traveler reviews. 
+      It helps users plan their trips with easy navigation and detailed packages.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/Main10.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+      <!-- Project 2 -->
+      <div class="project-card">
+  <img src="project-2.jpg" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>My Favourite Books</p>
+    <h3>Project Info:</h3>
+    <p>This project showcases a curated list of my favorite books using a clean and colorful layout. It highlights each book’s cover, title, and author with elegant styling. 
+      The design uses gradients and soft shadows for a visually appealing reading list.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5, CSS</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/CSS%20Task/April-12-CSSTask5.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+      <!-- Project 3 -->
+      <div class="project-card">
+  <img src="Project-3.jpg" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>Recipe Page – Caramel Pudding</p>
+    <h3>Project Info:</h3>
+    <p>This project features a simple and visually styled recipe page for making Caramel Pudding. It highlights key ingredients and step-by-step instructions. 
+      The design focuses on readability with clear sectioning and aesthetic color schemes to enhance user experience.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5, CSS</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/CSS%20Task/CSS-P11.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+
+<!-- Project 4 -->
+      <div class="project-card">
+  <img src="project-4.jpg" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>Our Services – Vetri Technology Solutions</p>
+    <h3>Project Info:</h3>
+    <p>This section highlights the key services offered by Vetri Technology Solutions, presented in a clean and 
+      responsive layout using HTML, CSS. A subtle gradient header and shadow effects enhance the professional look.
+       The footer completes the section with copyright details.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5, CSS</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/CSS%20Task/CSS-P12.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+
+<!-- Project 5 -->
+      <div class="project-card">
+  <img src="project-5.avif" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>Product Showcase Section</p>
+    <h3>Project Info:</h3>
+    <p>This section displays featured products in a clean card layout. 
+      Each product card includes an image, title, short description, and a "Buy Now" button styled for 
+      modern e-commerce design. Hover effects and responsive 
+      layout enhance user experience and product visibility.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5, CSS and Bootstrap</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/Bootstrap/Bootstrap%20MP-3.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+
+<!-- Project 6 -->
+      <div class="project-card">
+  <img src="project-6.jpg" alt="ExploreWorld" class="project-image">
+  <div class="project-details">
+    <h3>Project Title:</h3>
+    <p>Product Gallery</p>
+    <h3>Project Info:</h3>
+    <p>This responsive product gallery showcases items in a clean grid layout. 
+      Each product card features an image, title, and price. Smooth transform and transition effects
+       are applied to images, creating a subtle zoom-in on hover to enhance interactivity and visual appeal. 
+      Ideal for simple e-commerce or catalog displays.</p>
+    <p><strong>Technologies:</strong><br>
+      HTML5, CSS</p>
+    <p><strong>URL :</strong><br>
+      <a href="http://127.0.0.1:5500/CSS%20Task/CSS-P27.html" target="_blank" class="text-info">Visit Site</a></p>
+  </div>
+</div>
+    </div>
+  </div>
+
+</section>
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</body>
+</html>
+
